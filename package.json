@@ -1,0 +1,9 @@
+{
+  "name": "shop-app-autoposter",
+  "private": true,
+  "description": "Software marketing site for Shop App Autoposter for Shopify",
+  "scripts": {
+    "build": "node -e \"const fs=require('fs'); for (const file of ['public/index.html','public/pricing/index.html','public/terms/index.html','public/privacy/index.html','public/refund/index.html','public/contact/index.html','public/404.html','public/styles.css']) { if (!fs.existsSync(file)) { console.error('Missing '+file); process.exit(1); } }\"",
+    "start": "node server.js"
+  }
+}

@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: shop-autoposter
+    runtime: static
+    buildCommand: npm run build
+    staticPublishPath: public
+    routes:
+      - type: rewrite
+        source: /pricing
+        destination: /pricing/index.html
+      - type: rewrite
+        source: /terms
+        destination: /terms/index.html
+      - type: rewrite
+        source: /privacy
+        destination: /privacy/index.html
+      - type: rewrite
+        source: /refund
+        destination: /refund/index.html
+      - type: rewrite
+        source: /contact
+        destination: /contact/index.html
