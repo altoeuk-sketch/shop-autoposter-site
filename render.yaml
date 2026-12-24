@@ -20,3 +20,6 @@ services:
       - type: rewrite
         source: /contact
         destination: /contact/index.html
+      - type: rewrite
+        source: /thanks
+        destination: /thanks/index.html

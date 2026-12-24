@@ -153,7 +153,8 @@
             <li>Payments processed securely by Paddle.</li>
           </ul>
           <div class="actions" style="margin-top:18px">
-            <a class="btn btn-primary" href="/pricing">View the plan</a>
+            <button class="btn btn-primary" type="button" data-paddle-checkout>Subscribe</button>
+            <a class="btn btn-secondary" href="/pricing">View the plan</a>
           </div>
         </div>
         <div class="card">
@@ -197,7 +198,6 @@
           <summary>What is the refund window?</summary>
           <p>You can request a refund within 30 days of purchase for a new subscription. You can cancel any time to stop future renewals. See the <a href="/refund">Refund Policy</a>.</p>
         </details>
-        <p class="note">Checkout isn't open yet. Contact us to be notified when it launches.</p>
       </div>
     </section>
   </main>
@@ -231,5 +231,7 @@
       <p class="wordmark" aria-hidden="true">ALTOE</p>
     </div>
   </footer>
+  <script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
+  <script src="/checkout.js"></script>
 </body>
 </html>

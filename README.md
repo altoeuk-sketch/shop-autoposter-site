@@ -12,6 +12,7 @@ This site sells only the Windows desktop app. It does not list physical products
 - `/privacy` Privacy Policy
 - `/refund` Refund Policy
 - `/contact` Contact
+- `/thanks` Licence key after checkout
 
 Static files live in `public/`.
 
@@ -23,7 +24,7 @@ This repo is a Render static site.
 - Build command: `npm run build`
 - Publish directory: `public`
 
-`render.yaml` defines that static site and rewrites `/pricing`, `/terms`, `/privacy`, `/refund`, and `/contact` to each page's `index.html`.
+`render.yaml` defines that static site and rewrites `/pricing`, `/terms`, `/privacy`, `/refund`, `/contact`, and `/thanks` to each page's `index.html`.
 
 ## Local preview
 
