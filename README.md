@@ -2,7 +2,7 @@
 
 Software-only marketing website for Shop App Autoposter for Shopify, sold by Kevin Burgess trading as ALTOE.
 
-This site sells only the Windows desktop app. It does not list physical products.
+This site sells the Windows desktop app and the Chrome extension. Both use the same licence. It does not list physical products.
 
 ## Pages
 
